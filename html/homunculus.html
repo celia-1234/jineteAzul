@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Gruppo&family=Italiana&family=Nixie+One&family=Poiret+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/style_detalle.css" />
+    <link rel="stylesheet" href="../css/externo.css" />
+    <script src="../js/btnTop.js" type="text/javascript" defer></script>
+    <script src="../js/countDown.js" type="text/javascript" defer></script>
+    <link rel="icon" type="image/x-icon" href="../media/favicon-32x32.png">
+    <title>Homunculus Loxodontus</title>
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="../media/logo_transparente.png" alt="Logo">
+      <nav>
+        <a class="loc" href="../index.html">Inicio</a>
+        <a href="#">Galería</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#">Área privada</a>
+      </nav>
+    </header>
+
+    <main>
+      
+      <button id="btnTop" title="Volver arriba">↑</button>
+
+      <section class="navegacion">
+        <div>
+          <a href="#">Volver al catálogo</a>
+        </div>
+        <div>
+          <a class="ant" href="#">Anterior</a>
+          <a href="./estudio1.html">Siguiente</a>
+        </div>
+      </section>
+
+      <h1>Homunculus Loxodontus</h1>
+      <h2>Margret van Breevoort</h2>
+
+      <section class="detalle">
+        <div class="imagen">
+            <img src="../media/homunculus.png" alt="Homunculus Loxodontus">
+        </div>
+        <div class="ficha">
+
+            
+            <table>
+                <tr>
+                    <td>Descripción</td>
+                    <td>Réplica de la célebre obra "Homunculus Loxodontus", creada por la artista danesa Margret van Breevoort por encargo del hospital universitario de Leiden (Países Bajos). Trata de representar el sentimiento de espera que experimentan los pacientes en la sala de un centro médico.</td>
+                </tr>
+                <tr>
+                    <td>Materiales</td>
+                    <td>Escayola</td>
+                </tr>
+                <tr>
+                    <td>Dimensiones</td>
+                    <td>90 cm x 55 cm</td>
+                </tr>
+                <tr>
+                    <td>Peso</td>
+                    <td>35 kg</td>
+                </tr>
+                <tr>
+                    <td>Propietario</td>
+                    <td>Galerista</td>
+                </tr>
+                <tr>
+                    <td>Cuidados</td>
+                    <td>Colocar en un emplazamiento protegido de la luz solar directa. No requiere condiciones específicas de humedad relativa ambiental</td>
+                </tr>
+                <tr>
+                    <td>Tipo</td>
+                    <td>Escultura</td>
+                </tr>
+                <tr>
+                    <td>Estilo</td>
+                    <td>Contemporáneo</td>
+                </tr>
+            </table>
+          </div>
+          <div class="compra">
+              <div class="count_down">
+                  <div>
+                      <p>dias</p>
+                      <p id="dias">02</p>
+                  </div>
+                  <p>:</p>
+                <div>
+                      <p>horas</p>
+                      <p id="horas">18</p>
+                  </div>
+                  <p>:</p>
+                  <div>
+                      <p>minutos</p>
+                      <p id="minutos">02</p>
+                  </div>
+                  <p>:</p>
+                  <div>
+                    <p>segundos</p>
+                    <p id="segundos">00</p>
+                  </div>
+              </div>
+              <p id="info"></p>
+
+              
+                <table class="precio_det">
+                  <tr>
+                    <td colspan="3">Precios</td>
+                  </tr>
+                <tr>
+                  <td>3 días</td>
+                  <td>7 días</td>
+                  <td>15 días</td>
+                </tr>
+                <tr>
+                  <td>80 €</td>
+                  <td>112 €</td>
+                  <td>190 €</td>
+                </tr>
+              </table>
+
+              <div class="carrito">
+                  <form action="#" method="post">
+                      <div class="campo_texto">
+                          <label for="alquiler">Seleccionar modalidad de alquiler</label>
+                      <select name="alquiler" id="alquiler">
+                          <option value="flechazo">Flechazo (3 días)</option>
+                          <option value="flechazo">Romance (7 días)</option>
+                          <option value="flechazo">Obsesión (15 días)</option>
+                          <option value="flechazo">Personalizado</option>
+                      </select>
+                      </div>
+                      <input type="submit" class="btn-cta reservar" value="Reservar">
+                  </form>
+
+                    <div class="favorito">
+                      
+                      <p>Añadir a "Favoritos"</p>      
+                                          
+                      <label class="container">
+                        <input type="checkbox" checked="checked" />
+                        <svg
+                          class="save-regular"
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="1em"
+                          viewBox="0 0 384 512"
+                        >
+                          <path
+                            d="M0 48C0 21.5 21.5 0 48 0l0 48V441.4l130.1-92.9c8.3-6 19.6-6 27.9 0L336 441.4V48H48V0H336c26.5 0 48 21.5 48 48V488c0 9-5 17.2-13 21.3s-17.6 3.4-24.9-1.8L192 397.5 37.9 507.5c-7.3 5.2-16.9 5.9-24.9 1.8S0 497 0 488V48z"
+                          ></path>
+                        </svg>
+                        <svg
+                          class="save-solid"
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="1em"
+                          viewBox="0 0 384 512"
+                        >
+                          <path
+                            d="M0 48V487.7C0 501.1 10.9 512 24.3 512c5 0 9.9-1.5 14-4.4L192 400 345.7 507.6c4.1 2.9 9 4.4 14 4.4c13.4 0 24.3-10.9 24.3-24.3V48c0-26.5-21.5-48-48-48H48C21.5 0 0 21.5 0 48z"
+                          ></path>
+                        </svg>
+                      </label>
+
+
+                    </div>
+                  
+              </div>
+          </div>
+      </section>
+
+
+
+    </main>
+
+    <footer>
+      
+      <div class="pie_izq">
+        
+        <img src="../media/logo_transparente.png" alt="logo">
+        <p><span>JINETE AZUL</span></p>
+        <div class="politicas">
+          <a href="#">Política de cookies</a>
+          <a href="#">Política de privacidad</a>
+        </div>
+      </div>
+      
+      <div class="social">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-tiktok"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+
+      <div class="pie_der">
+        <h4 id="contacto">Formulario de contacto</h4>
+        <div>
+
+          <form action="#" method="post">
+
+              <div class="campo_texto doble_campo">
+                <div class="campo_texto">
+                  <label for="nombre">Nombre</label>
+                  <input type="text" name="nombre" id="nombre" />
+                </div>
+
+                <div class="campo_texto">
+                <label for="Email">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="miemail@correo.com"
+                />
+              </div>
+              </div>
+
+              
+
+              <div class="campo_texto">
+                <label for="comentario">Cuéntanos lo que quieras</label>
+                <textarea name="comentario" rows="4" cols="35"></textarea>
+              </div>
+
+              <div class="campo_texto btn_enviar">
+                <div>
+                  <input
+                    type="checkbox"
+                    name="newsletter"
+                    id="newsletter"
+                  />Quiero recibir noticias por email
+                  <br />
+                  <input type="checkbox" name="privacidad" id="privacidad" />He
+                  leído y acepto la Política de privacidad
+                </div>
+                <input type="submit" class="btn-cta" value="Enviar solicitud" />
+              </div>
+              
+          </form>
+        </div>
+      </div>
+      
+    </footer>
+  </body>
+</html>
